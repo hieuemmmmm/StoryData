@@ -1520,6 +1520,51 @@
    "name": "syllables_v1_p06.json",
    "bytes": 4719,
    "sha256": "7d3b19f4bf565a5e647919a714fe237352cf6bd909a0aefda40e76f4598f1059"
+  },
+  {
+   "name": "audio_v1_p01.json",
+   "bytes": 9000,
+   "sha256": "dc4fbce43e0db7aa1215fc0d92fe359962cc8be4ff782b17cf25595818f1024c"
+  },
+  {
+   "name": "audio_v1_p02.json",
+   "bytes": 8991,
+   "sha256": "89ee4c01ddf884cbc402bd52eab30b31db93c915061ff2729ab9f910caa5cc73"
+  },
+  {
+   "name": "audio_v1_p03.json",
+   "bytes": 8995,
+   "sha256": "e872ea5463d677b86401960717340801d9748d31293906a665a570fa300c3024"
+  },
+  {
+   "name": "audio_v1_p04.json",
+   "bytes": 8993,
+   "sha256": "5289a60bae2fbc94b533f8c43bc8200dec74647c4bd8754da3b4367327f09ca5"
+  },
+  {
+   "name": "audio_v1_p05.json",
+   "bytes": 9000,
+   "sha256": "1179deddd31fcf8ef26d80b585894f509156839cf4e13ce286bf005832efa82e"
+  },
+  {
+   "name": "audio_v1_p06.json",
+   "bytes": 8995,
+   "sha256": "799dfa7b22f41dd9e1674e2e2be85ef177e66ee8d5bcdb405e24804439dc71f0"
+  },
+  {
+   "name": "audio_v1_p07.json",
+   "bytes": 8996,
+   "sha256": "07b15924be688be4298d260c48fefefeacf1a990ad14e5cc0dc23da1433a7746"
+  },
+  {
+   "name": "audio_v1_p08.json",
+   "bytes": 8995,
+   "sha256": "8e6433a9035604e4c937ef1026a536c97648d438f3f4d66262e3d62b9f2a9f30"
+  },
+  {
+   "name": "audio_v1_p09.json",
+   "bytes": 2845,
+   "sha256": "e0c8487339ebbe14917c24f1ddb4c472b38d8e2c55f15d01e0d46cb83b7ef716"
   }
  ]
 }
