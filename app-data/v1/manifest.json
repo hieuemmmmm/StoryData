@@ -1568,13 +1568,13 @@
   },
   {
    "name": "img_v1_index.json",
-   "bytes": 62217,
-   "sha256": "761e60b47bdbb3e7570d6d45122e1cf699101fda03686be152f5ab02ba87c18a"
+   "bytes": 70749,
+   "sha256": "9fa94fcb5e646a0b21dd5e25cbb36ad88dd8177743f5068dbe0510d71e2c8f58"
   },
   {
    "name": "img_v1_credits.json",
-   "bytes": 138653,
-   "sha256": "319957d73ed497b2032a567d75c5b5cf76c949221342f81a83d0f62e6fc6b5a3"
+   "bytes": 161006,
+   "sha256": "4351c22effc03e75cd5b982045f0532e8c1ce17f8b3db41446f5f429dea4ac3e"
   }
  ]
 }
